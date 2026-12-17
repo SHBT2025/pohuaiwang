@@ -1,0 +1,22 @@
+{
+  "name": "pohuaiwang",
+  "version": "1.0.0",
+  "description": "破坏王 · KAIJU BREAKER — 纯代码体素破坏游戏 v1.0（MiniMax M4 两轮迭代）",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "shot": "node test/shot.mjs"
+  },
+  "keywords": [
+    "game",
+    "threejs",
+    "webgl",
+    "voxel",
+    "destruction"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "^26.2.0",
+    "three": "^0.170.0"
+  }
+}
